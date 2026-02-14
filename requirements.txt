@@ -1,0 +1,6 @@
+torch==2.2.0
+transformers==4.56.0
+sentencepiece==0.2.1
+datasets==4.5.0
+accelerate==0.33.0
+flask==2.3.3
